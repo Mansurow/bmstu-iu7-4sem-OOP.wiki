@@ -36,3 +36,5 @@ Welcome to the bmstu_OOP wiki!
 [Лекции 10]
 
 [Лекции 11]
+
+[Лекции 12]
