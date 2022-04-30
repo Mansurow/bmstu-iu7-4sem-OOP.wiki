@@ -15,7 +15,7 @@ Welcome to the bmstu_OOP wiki!
 > Экзамен - 30 баллов
 ---
 Ресурсы кроме лекций:
-- [Microaoft Документация по языку C++](https://docs.microsoft.com/ru-ru/cpp/cpp/?view=msvc-160)
+- [Microsoft Документация по языку C++](https://docs.microsoft.com/ru-ru/cpp/cpp/?view=msvc-160)
 - [Ravesli С++ для начинающих](https://ravesli.com/uroki-cpp/)
 
 ---
